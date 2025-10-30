@@ -1,11 +1,11 @@
 # Chat AI App
 
-A modern AI-powered chat application built with **Stream Chat**, **OpenAI**, and **web search capabilities**. This full-stack application provides an intelligent writing assistant that can help with content creation, research, and real-time collaboration.
+A modern AI-powered chat application built with **Stream Chat**, **Gemini**, and **web search capabilities**. This full-stack application provides an intelligent writing assistant that can help with content creation, research, and real-time collaboration.
 
 ## 🚀 Features
 
 - **Real-time Chat**: Powered by [GetStream.io](https://getstream.io) for seamless messaging
-- **AI Writing Assistant**: OpenAI GPT-4 integration for intelligent content generation
+- **AI Writing Assistant**: Gemini 2.5 Flash integration for intelligent content generation
 - **Web Search**: Live web search capabilities using Tavily API for current information
 - **Modern UI**: Beautiful React interface with dark/light theme support
 - **Writing Prompts**: Categorized writing prompts for business, content, communication, and creative tasks
@@ -35,7 +35,7 @@ A modern AI-powered chat application built with **Stream Chat**, **OpenAI**, and
 - Node.js 20 or higher
 - npm or yarn package manager
 - GetStream.io account (free tier available)
-- OpenAI API account
+- GEMINI API account
 - Tavily API account (for web search)
 
 ## 🛠️ Setup Instructions
@@ -74,8 +74,8 @@ Configure your `.env` file with the following keys:
 STREAM_API_KEY=your_stream_api_key_here
 STREAM_API_SECRET=your_stream_api_secret_here
 
-# OpenAI API key - Get from https://platform.openai.com/api-keys
-OPENAI_API_KEY=your_openai_api_key_here
+# GEMINI API key - Get from https://platform.openai.com/api-keys
+GEMINI_API_KEY=your_gemini_api_key_here
 
 # Tavily API key - Get from https://tavily.com
 TAVILY_API_KEY=your_tavily_api_key_here
@@ -307,10 +307,6 @@ npm run build
 4. Test thoroughly
 5. Submit a pull request
 
-## 📄 License
-
-This project is licensed under the MIT License.
-
 ## 🆘 Support
 
 For support and questions:
@@ -321,4 +317,4 @@ For support and questions:
 
 ---
 
-Built with ❤️ using GetStream.io, OpenAI, and modern web technologies.
+Built with ❤️ by Nikhil using GetStream.io, GEMINI, and modern web technologies.
